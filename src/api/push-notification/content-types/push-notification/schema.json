@@ -1,0 +1,15 @@
+{
+  "kind": "collectionType",
+  "collectionName": "push_notifications",
+  "info": {
+    "singularName": "push-notification",
+    "pluralName": "push-notifications",
+    "displayName": "Push Notification"
+  },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "body": { "type": "text", "required": true },
+    "topic": { "type": "string" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "email_drafts",
+  "info": {
+    "singularName": "email-draft",
+    "pluralName": "email-drafts",
+    "displayName": "Email Draft"
+  },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "body": { "type": "text", "required": true },
+    "topic": { "type": "string" }
+  }
+}
